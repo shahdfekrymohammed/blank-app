@@ -18,5 +18,6 @@ elif name == "ali":
 
 elif name == "omar fawzy":
     st.write("هكون ممنونة جداً لك لو هكرتلي اكونته ")
-    elif name != "":
+
+elif name != "":
     st.write(" User Not Found ")
