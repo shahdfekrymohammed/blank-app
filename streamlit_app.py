@@ -1,28 +1,22 @@
 import streamlit as st
 
-st.title(" مصلى السيدات ")
-name = st.text_input(" Enter your name :")
+st.title("الرجالة النص كوم ")
+name = st.text_input("Enter your name :")
 name = name.lower().strip()
 
-if name == "malak mahmoud":
-    st.write("بحبك يا ملوكة لوكا لوكا ❤️")
-    st.balloons()
+if name == "omar saad":
+    st.write("هتسقط ")
 
-elif name == "malak reda":
-    st.write("يارب تتجوزي يور هاسبيند ")
-    st.balloons()
+elif name == "ayman":
+    st.write("هتتجوز قريب ")
 
-elif name == "hanaa":
-    st.write("بحبك يا عناء ")
-    st.balloons()
+elif name == "saad":
+    st.write("تجارة انجلش ")
 
-elif name == "bery":
-    st.write("بحبك يا راس بيري ")
-    st.balloons()
+elif name == "ali":
+    st.write("رئيس واستاذ في العجن ونفسه يشوف البابا ويقوله ")
 
-elif name == "lamia":
-    st.write("بحبك يا لوز ")
-    st.balloons()
-
-elif name != "": # لو الاسم مش أي واحدة من اللي فوق ومش فاضي
-    st.write("بحبك يا نووووور ❤️")
+elif name == "omar fawzy":
+    st.write("هكون ممنونة جداً لك لو هكرتلي اكونته ")
+    elif name != "":
+    st.write(" User Not Found ")
